@@ -32,7 +32,7 @@ docker run -d --name jenkins -p 8080:8080 -p 50000:50000 jenkins/jenkins:lts
 
 ### Step 3: Get Jenkins Initial Admin Password
 ```bash
-docker exec jenkins cat /var/jenkins_home/secrets/initialAdminPassword
+docker exec -it jenkins cat /var/jenkins_home/secrets/initialAdminPassword
 ```
 
 ### Step 4: Setup Jenkins
