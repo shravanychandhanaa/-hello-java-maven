@@ -41,6 +41,7 @@ docker exec -it jenkins cat /var/jenkins_home/secrets/initialAdminPassword
 
 ### Step 5: Copy Project Files into Jenkins Container
 ```bash
+docker exec jenkins ls /var/jenkins_home/workspace
 docker cp pom.xml jenkins:/var/jenkins_home/workspace/hello-java-maven/
 docker cp src jenkins:/var/jenkins_home/workspace/hello-java-maven/
 ```
